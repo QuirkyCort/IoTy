@@ -1,0 +1,10 @@
+{
+  "type": "music_update_return",
+  "message0": "#blk-music_update#",
+  "args0": [],
+  "inputsInline": true,
+  "output": "Boolean",
+  "colour": 230,
+  "tooltip": "#blk-music_update_return_tooltip#",
+  "helpUrl": ""
+}

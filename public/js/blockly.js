@@ -51,7 +51,7 @@ var blockly = new function() {
 
   // Load toolbox
   this.loadToolBox = function() {
-    return fetch('toolbox.xml?v=e0e234d2')
+    return fetch('toolbox.xml?v=d6e2684e')
       .then(response => response.text())
       .then(function(response) {
         response = i18n.replace(response);
@@ -90,7 +90,7 @@ var blockly = new function() {
 
   // Load custom blocks
   this.loadCustomBlocks = function() {
-    return fetch('customBlocks.json?v=ae882b96')
+    return fetch('customBlocks.json?v=3feecb90')
       .then(response => response.text())
       .then(function(response) {
         let json = JSON.parse(i18n.replace(response));

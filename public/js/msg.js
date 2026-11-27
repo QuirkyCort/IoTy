@@ -2545,6 +2545,9 @@ let MSGS = {
   '#blk-music_update_tooltip#': {
     en: 'When \\"don\'t wait\\" is set, you must run this frequently to play the music.',
   },
+  '#blk-music_update_return_tooltip#': {
+    en: 'Same as the update block, but returns True if a new note is played.',
+  },
   '#blk-music_stop#': {
     en: 'music: stop',
   },

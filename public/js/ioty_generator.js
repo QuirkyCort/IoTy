@@ -3932,6 +3932,12 @@ var ioty_generator = new function() {
       return code;
     },
 
+    'music_update_return': function(block) {
+      let code = 'music_device.update()';
+
+      return [code, Blockly.Python.ORDER_ATOMIC];
+    },
+
     'music_stop': function(block) {
       let code =
         'music_device.stop()\n';
